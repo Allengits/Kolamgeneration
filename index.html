@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Kolam Step Video</title>
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://docs.opencv.org/4.7.0/opencv.js"></script>
+</head>
+<body>
+  <h1>Kolam Step-by-Step Video Generator</h1>
+
+  <input type="file" id="imgInput" accept="image/*">
+  <button id="analyzeBtn" disabled>Analyze</button>
+  <button id="playBtn" disabled>Play Tutorial</button>
+
+  <div class="speed-control">
+    <label for="speedRange">Speed:</label>
+    <input type="range" id="speedRange" min="0.25" max="2" step="0.25" value="1">
+    <span id="speedValue">1x</span>
+  </div>
+
+  <div class="container">
+    <canvas id="kolamCanvas"></canvas>
+    <div id="stepOverlay"></div>
+  </div>
+
+  <p id="info"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

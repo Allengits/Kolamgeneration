@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+input, button {
+  padding: 8px 12px;
+  margin: 5px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.container {
+  position: relative;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+#kolamCanvas {
+  background: white;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+}
+
+#stepOverlay {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.speed-control {
+  margin-top: 15px;
+  font-size: 14px;
+}
